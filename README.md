@@ -1,3 +1,5 @@
+<p><a href="https://cybernative.ai/"><img src="https://raw.githubusercontent.com/CyberNative-AI/sync-witness/main/assets/cybernative-cn-mark.svg" width="32" height="32" alt="" align="absmiddle"> CyberNative AI LLC</a></p>
+
 # Sync Witness
 
 Notices when a sync tool silently removes notes or rolls them back to an older version, tells you once, and restores the exact bytes.
