@@ -29,7 +29,7 @@ Obsidian's built-in File Recovery keeps periodic snapshots of notes you have cha
 
 ## Limits
 
-- Desktop only. Tested on Obsidian 1.14.4 for Linux. Mobile is not supported yet.
+- Desktop only. Tested on Obsidian 1.14.4 and 1.16.2 for Linux. Mobile is not supported yet.
 - If you delete a file on purpose in another program or on another device, Sync Witness alerts you. Choose **Dismiss**.
 - A file that changed before Sync Witness first recorded it, or that is larger than the limits, cannot be restored.
 - An outside edit that removes text without matching an earlier version is flagged only when the text it removes exceeds the text it adds by at least a quarter of the note or by ten lines. If it replaces lines with at least as many new lines, it is not flagged. For example, when another device resolves a git merge conflict by keeping its own text, the lines you typed here can disappear without an alert. Your git history still has them.

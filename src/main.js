@@ -108,7 +108,7 @@ module.exports = class SyncWitness extends Plugin {
     let hit = false;
     this.app.workspace.iterateAllLeaves((leaf) => {
       const v = leaf.view;
-      if (v instanceof TextFileView && v.file && v.file.path === path && v.saving && v.lastSavedData === data) hit = true;
+      if (v instanceof TextFileView && v.file && v.file.path === path && v.lastSavedData === data) hit = true;
     });
     return hit;
   }
